@@ -4,7 +4,7 @@ Tags: multi-tenant, multisite, multi site, multi domain, saas
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.18
+Stable tag: 1.1.19
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Plugin URI: https://grabwp.com
@@ -33,22 +33,30 @@ GrabWP Tenancy provides the foundation for multi-tenant WordPress with essential
 * **Basic Admin Interface**: Simple tenant management through WordPress admin
 * **Early Initialization**: Plugin loads before WordPress core hooks
 
+= Who It's For =
+
+* WordPress freelancers and agencies who run many client sites and want one installation to manage them
+* Site builders who want separate sites without the setup of WordPress Multisite
+* Anyone testing multi-tenant WordPress on a single server, with path-based routing so no DNS changes are needed
+
 = Need More? Upgrade to Pro =
 
-Managing multiple client sites and need enterprise-grade isolation? **[GrabWP Tenancy Pro](https://grabwp.com/pro/)** adds:
+Managing many client sites and need stronger isolation per tenant? **[GrabWP Tenancy Pro](https://grabwp.com/pro/)** adds:
 
-* **Dedicated MySQL or SQLite** database per tenant — complete data isolation, zero cross-tenant risk
-* **Full wp-content separation** — isolated themes, plugins & uploads per tenant
-* **AJAX backup & restore** — 7-step backup, 8-step restore with real-time progress UI
-* **Cross-database migration** — move tenants freely between shared MySQL, dedicated MySQL, and SQLite
-* **Extension sync & management** — sync plugins/themes with filesystem, switch between symlink and copy installs
-* **Broken symlink auto-repair** — one-click detection and repair
-* **Custom tenant data location** — store content outside wp-content/uploads using settings or wp-config.php
-* **Per-tenant config files** — each tenant gets its own config; new tenants inherit master defaults
+* **Dedicated MySQL or SQLite** database per tenant: complete data isolation, zero cross-tenant risk
+* **Full wp-content separation**: isolated themes, plugins & uploads per tenant
+* **AJAX backup & restore**: 7-step backup, 8-step restore with real-time progress UI
+* **Cross-database migration**: move tenants freely between shared MySQL, dedicated MySQL, and SQLite
+* **Extension sync & management**: sync plugins/themes with filesystem, switch between symlink and copy installs
+* **Broken symlink auto-repair**: one-click detection and repair
+* **Custom tenant data location**: store content outside wp-content/uploads using settings or wp-config.php
+* **Per-tenant config files**: each tenant gets its own config; new tenants inherit master defaults
 
-**From $9.99/month** — all plans include every feature. Use code `EARLYBIRDPRO` for 20% off.
+**From $9.99/month.** All plans include every feature. Use code `EARLYBIRDPRO` for 20% off.
 
 👉 **[Get Pro Now](https://grabwp.com/pro/)**
+
+**Enjoying GrabWP Tenancy?** Please [leave a review on WordPress.org](https://wordpress.org/support/plugin/grabwp-tenancy/reviews/#new-post). It helps other site builders find the plugin.
 
 == Frequently Asked Questions ==
 
@@ -76,7 +84,7 @@ The plugin is designed to be compatible with most WordPress plugins. However, pl
 
 = How is this different from WordPress Multisite? =
 
-WordPress Multisite shares one database, one set of plugins, and one set of themes across all sites. GrabWP Tenancy gives each tenant true isolation — separate table prefixes, separate upload directories, and with Pro, completely dedicated databases and per-tenant plugins/themes. No network admin complexity, no shared-database risks.
+WordPress Multisite shares one database, one set of plugins, and one set of themes across all sites. GrabWP Tenancy gives each tenant true isolation: separate table prefixes, separate upload directories, and with Pro, completely dedicated databases and per-tenant plugins/themes. No network admin complexity, no shared-database risks.
 
 = Can I manage 50+ client sites with this? =
 
@@ -96,6 +104,10 @@ Yes. GrabWP Tenancy is built for WordPress freelancers and agencies managing mul
 **📖 Need detailed setup instructions?** Visit our [complete documentation](https://grabwp.com) for step-by-step guides and troubleshooting.
 
 == Changelog ==
+
+= 1.1.19 =
+* Enhance: Copy diagnostics on the Status page now includes your GrabWP Settings values and shows which ones are preset in wp-config.php. Secrets stay redacted.
+* Change: Clearer plugin description, with a short "Who It's For" section.
 
 = 1.1.18 =
 * Fix: WP-CLI commands and cron jobs for path-based tenants now use the main site address instead of `https://nodomain.local`, so links and emails they generate point to the right site.

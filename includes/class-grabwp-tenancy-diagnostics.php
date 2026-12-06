@@ -181,10 +181,34 @@ class GrabWP_Tenancy_Diagnostics {
 			'environment'    => $environment,
 			'grabwp'         => $grabwp,
 			'system_info'    => self::system_info( $environment, $grabwp ),
+			'settings'       => self::settings(),
 			'checks'         => self::checks( $hosting, 'rest' === $source ),
 			'log'            => self::log_tail( GrabWP_Tenancy_Path_Manager::get_configured_base_path() . '/grabwp_debug.log' ),
 			'wp_log'         => self::log_tail( self::wp_debug_log_file() ),
 		);
+	}
+
+	/**
+	 * Effective Base settings and any preset constants, extended before redaction.
+	 *
+	 * @return array Setting name => value and preset information.
+	 */
+	private static function settings() {
+		$settings  = GrabWP_Tenancy_Settings::get_instance();
+		$presets   = GrabWP_Tenancy_Settings::get_preset_constants();
+		$constants = GrabWP_Tenancy_Settings::get_setting_constants();
+		$rows      = array();
+		foreach ( GrabWP_Tenancy_Settings::get_defaults() as $key => $default ) {
+			$preset = array_key_exists( $key, $presets );
+			$rows[ $key ] = array(
+				'value'           => $preset ? $presets[ $key ] : $settings->get( $key, $default ),
+				'preset_override' => $preset,
+				'preset_constant' => $preset ? ( $constants[ $key ] ?? null ) : null,
+			);
+		}
+		/** Filter diagnostic settings before the entire payload is redacted. */
+		$filtered = apply_filters( 'grabwp_tenancy_diagnostics_settings', $rows );
+		return is_array( $filtered ) ? $filtered : $rows;
 	}
 
 	/**
