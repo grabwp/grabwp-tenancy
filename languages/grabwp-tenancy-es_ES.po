@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-01T09:49:28+00:00\n"
-"PO-Revision-Date: 2026-11-07 19:29+0000\n"
+"PO-Revision-Date: 2026-12-22 16:58+0000\n"
 "Language: es_ES\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: grabwp-tenancy\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: admin/views/tenants.php:16
 #: includes/class-grabwp-tenancy-admin.php:273
 #: includes/class-grabwp-tenancy-admin.php:550
-#: includes/class-grabwp-tenancy-diagnostics.php:291
+#: includes/class-grabwp-tenancy-diagnostics.php:315
 msgid "GrabWP Tenancy"
 msgstr "GrabWP Tenancy"
 
@@ -141,13 +141,13 @@ msgstr "Los sitios con dominio se abren en él; los que no tienen se abren en la
 #: admin/views/partials/routing-mode-options.php:28
 #: admin/views/partials/settings-routing.php:43
 #: admin/views/setup-steps/routing.php:78
-#: includes/class-grabwp-tenancy-diagnostics.php:215
+#: includes/class-grabwp-tenancy-diagnostics.php:239
 msgid "Routing mode"
 msgstr "Modo de enrutamiento"
 
 #: admin/views/partials/settings-field-rows.php:43
 #: admin/views/partials/settings-management.php:37
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 msgid "Yes"
 msgstr "Sí"
 
@@ -175,7 +175,7 @@ msgid "Not saved yet. Your sites use Path and domain, the behaviour from before 
 msgstr "Aún no guardado. Tus sitios usan Ruta y dominio, el comportamiento anterior a los modos de enrutamiento."
 
 #: admin/views/partials/settings-routing.php:63
-#: includes/class-grabwp-tenancy-diagnostics.php:216
+#: includes/class-grabwp-tenancy-diagnostics.php:240
 msgid "Path prefix"
 msgstr "Prefijo de ruta"
 
@@ -789,34 +789,34 @@ msgstr "No hay un resultado reciente. Usa Comprobar de nuevo para probar si este
 msgid "This server cannot open its own address, so new sites must be installed in the browser. Check firewall, basic auth, or the server routing rules."
 msgstr "Este servidor no puede abrir su propia dirección, así que los sitios nuevos deben instalarse en el navegador. Revisa el cortafuegos, la autenticación básica o las reglas de enrutamiento del servidor."
 
-#: admin/views/partials/system-check.php:79
+#: admin/views/partials/system-check.php:90
 msgid "System Information"
 msgstr "Información del sistema"
 
 #. translators: 1: WordPress version, 2: PHP version, 3: server software label
-#: admin/views/partials/system-check.php:84
+#: admin/views/partials/system-check.php:95
 #, php-format
 msgid "WP %1$s · PHP %2$s · %3$s"
 msgstr "WP %1$s · PHP %2$s · %3$s"
 
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 #: admin/views/status-base.php:119
 msgid "No"
 msgstr "No"
 
-#: admin/views/partials/system-check.php:102
+#: admin/views/partials/system-check.php:113
 msgid "Not set"
 msgstr "Sin definir"
 
-#: admin/views/partials/system-check.php:127
+#: admin/views/partials/system-check.php:138
 msgid "Support diagnostics"
 msgstr "Diagnóstico para soporte"
 
-#: admin/views/partials/system-check.php:128
+#: admin/views/partials/system-check.php:139
 msgid "Copies a summary of these checks, the System Information and the last lines of the GrabWP and WordPress debug logs to your clipboard. Passwords, keys, salts, emails and file paths are left out. Nothing is sent anywhere: paste it into your support request."
 msgstr "Copia al portapapeles un resumen de estas comprobaciones, la información del sistema y las últimas líneas de los registros de depuración de GrabWP y WordPress. Se omiten contraseñas, claves, salts, correos y rutas de archivos. No se envía nada: pégalo en tu solicitud de soporte."
 
-#: admin/views/partials/system-check.php:130
+#: admin/views/partials/system-check.php:141
 msgid "Copy diagnostics"
 msgstr "Copiar diagnóstico"
 
@@ -1189,7 +1189,7 @@ msgstr "La cuenta de administrador del nuevo sitio utiliza este correo electrón
 
 #: admin/views/setup-steps/site.php:121
 #: admin/views/tenant-create.php:137
-#: includes/class-grabwp-tenancy-diagnostics.php:296
+#: includes/class-grabwp-tenancy-diagnostics.php:320
 msgid "WordPress"
 msgstr "WordPress"
 
@@ -1418,7 +1418,7 @@ msgid "Base Plugin"
 msgstr "Plugin base"
 
 #: admin/views/status.php:59
-#: includes/class-grabwp-tenancy-diagnostics.php:213
+#: includes/class-grabwp-tenancy-diagnostics.php:237
 msgid "Pro Plugin"
 msgstr "Plugin Pro"
 
@@ -2044,239 +2044,239 @@ msgstr "El diagnóstico solo está disponible en el sitio principal."
 msgid "Sorry, you are not allowed to read diagnostics."
 msgstr "Lo sentimos, no tienes permiso para leer el diagnóstico."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:212
+#: includes/class-grabwp-tenancy-diagnostics.php:236
 msgid "Base Plugin Version"
 msgstr "Versión del plugin base"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:214
+#: includes/class-grabwp-tenancy-diagnostics.php:238
 msgid "Registered Tenants"
 msgstr "Tenants registrados"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 #, php-format
 msgid "%1$s, %2$s"
 msgstr "%1$s, %2$s"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Active"
 msgstr "Activo"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Inactive"
 msgstr "Inactivo"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:225
+#: includes/class-grabwp-tenancy-diagnostics.php:249
 msgid "Web Server"
 msgstr "Servidor web"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:227
+#: includes/class-grabwp-tenancy-diagnostics.php:251
 msgid ".htaccess files are not used by Nginx. Configure tenant routing in your server block instead."
 msgstr "Nginx no usa archivos .htaccess. Configura el enrutamiento de tenants en el bloque server."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "mod_rewrite"
 msgstr "mod_rewrite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Cannot detect (apache_get_modules unavailable)"
 msgstr "No se puede detectar (apache_get_modules no disponible)"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Path routing requires mod_rewrite. Query string routing (?site=id) will be used as fallback."
 msgstr "El enrutamiento por rutas requiere mod_rewrite. Se usará el enrutamiento por cadena de consulta (?site=id) como alternativa."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:236
+#: includes/class-grabwp-tenancy-diagnostics.php:260
 msgid "PHP Version"
 msgstr "Versión de PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:237
+#: includes/class-grabwp-tenancy-diagnostics.php:261
 msgid "PHP SAPI"
 msgstr "PHP SAPI"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:238
+#: includes/class-grabwp-tenancy-diagnostics.php:262
 msgid "PHP memory limit"
 msgstr "Límite de memoria de PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:239
+#: includes/class-grabwp-tenancy-diagnostics.php:263
 msgid "PHP time limit"
 msgstr "Límite de tiempo de PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:240
+#: includes/class-grabwp-tenancy-diagnostics.php:264
 msgid "Max upload size"
 msgstr "Tamaño máximo de subida"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:241
+#: includes/class-grabwp-tenancy-diagnostics.php:265
 msgid "PHP post max size"
 msgstr "Tamaño máximo de POST de PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "Sodium"
 msgstr "Sodium"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "GrabWP Pro needs it to encrypt tenant database passwords."
 msgstr "GrabWP Pro lo necesita para cifrar las contraseñas de las bases de datos de los inquilinos."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "symlink()"
 msgstr "symlink()"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "GrabWP Pro needs it for domain links."
 msgstr "GrabWP Pro lo necesita para los enlaces de dominio."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "ZipArchive"
 msgstr "ZipArchive"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "Backups, restores and add-on installs need it."
 msgstr "Lo necesitan las copias de seguridad, las restauraciones y la instalación de complementos."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "PDO SQLite"
 msgstr "PDO SQLite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "Tenants with SQLite databases need it."
 msgstr "Lo necesitan los inquilinos con bases de datos SQLite."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "Tokenizer"
 msgstr "Tokenizer"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "The wp-config.php checks need it."
 msgstr "Lo necesitan las comprobaciones de wp-config.php."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "SimpleXML"
 msgstr "SimpleXML"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "Backups to S3 storage need it."
 msgstr "Lo necesitan las copias de seguridad en almacenamiento S3."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:260
+#: includes/class-grabwp-tenancy-diagnostics.php:284
 msgid "OPcache"
 msgstr "OPcache"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:261
+#: includes/class-grabwp-tenancy-diagnostics.php:285
 msgid "cURL"
 msgstr "cURL"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:262
+#: includes/class-grabwp-tenancy-diagnostics.php:286
 msgid "mbstring"
 msgstr "mbstring"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:267
+#: includes/class-grabwp-tenancy-diagnostics.php:291
 msgid "Custom file"
 msgstr "Archivo personalizado"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:276
+#: includes/class-grabwp-tenancy-diagnostics.php:300
 msgid "WordPress directory"
 msgstr "Directorio de WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:277
+#: includes/class-grabwp-tenancy-diagnostics.php:301
 msgid "wp-content directory"
 msgstr "Directorio wp-content"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:278
+#: includes/class-grabwp-tenancy-diagnostics.php:302
 msgid "Plugins directory"
 msgstr "Directorio de plugins"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:279
+#: includes/class-grabwp-tenancy-diagnostics.php:303
 msgid "Uploads directory"
 msgstr "Directorio de subidas"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "MU-Plugins Dir Writable"
 msgstr "Directorio MU-Plugins escribible"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "Auto-install of MU-plugin will not work. Manual installation required."
 msgstr "La autoinstalación del mu-plugin no funcionará. Se requiere instalación manual."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Data Dir Writable"
 msgstr "Directorio de datos escribible"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Plugin needs write access to create tenant directories and manage configuration files."
 msgstr "El plugin necesita acceso de escritura para crear los directorios de los tenants y gestionar los archivos de configuración."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:298
+#: includes/class-grabwp-tenancy-diagnostics.php:322
 msgid "WordPress Version"
 msgstr "Versión de WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:299
+#: includes/class-grabwp-tenancy-diagnostics.php:323
 msgid "Site language"
 msgstr "Idioma del sitio"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:300
+#: includes/class-grabwp-tenancy-diagnostics.php:324
 msgid "Environment type"
 msgstr "Tipo de entorno"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:301
+#: includes/class-grabwp-tenancy-diagnostics.php:325
 msgid "Permalink structure"
 msgstr "Estructura de enlaces permanentes"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:302
+#: includes/class-grabwp-tenancy-diagnostics.php:326
 msgid "HTTPS"
 msgstr "HTTPS"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "WordPress Multisite"
 msgstr "WordPress Multisite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "GrabWP Tenancy is not designed for Multisite."
 msgstr "GrabWP Tenancy no está diseñado para Multisite."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:304
+#: includes/class-grabwp-tenancy-diagnostics.php:328
 msgid "Object cache drop-in"
 msgstr "Drop-in de caché de objetos"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:305
+#: includes/class-grabwp-tenancy-diagnostics.php:329
 msgid "Page cache drop-in"
 msgstr "Drop-in de caché de página"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:310
+#: includes/class-grabwp-tenancy-diagnostics.php:334
 msgid "Server"
 msgstr "Servidor"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:315
+#: includes/class-grabwp-tenancy-diagnostics.php:339
 msgid "PHP extensions"
 msgstr "Extensiones de PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:320
+#: includes/class-grabwp-tenancy-diagnostics.php:344
 msgid "Database"
 msgstr "Base de datos"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:322
+#: includes/class-grabwp-tenancy-diagnostics.php:346
 msgid "Database Engine"
 msgstr "Motor de base de datos"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:323
+#: includes/class-grabwp-tenancy-diagnostics.php:347
 msgid "Database server version"
 msgstr "Versión del servidor de base de datos"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:324
+#: includes/class-grabwp-tenancy-diagnostics.php:348
 msgid "Table prefix"
 msgstr "Prefijo de tablas"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:325
+#: includes/class-grabwp-tenancy-diagnostics.php:349
 msgid "Database charset"
 msgstr "Juego de caracteres de la base de datos"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:330
+#: includes/class-grabwp-tenancy-diagnostics.php:354
 msgid "WordPress constants"
 msgstr "Constantes de WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:335
+#: includes/class-grabwp-tenancy-diagnostics.php:359
 msgid "Writable directories"
 msgstr "Directorios con permiso de escritura"
 
@@ -2438,23 +2438,23 @@ msgstr "Revisa grabwp_debug.log para más detalles. Para quitar un bloque de Gra
 msgid "Dismiss"
 msgstr "Descartar"
 
-#: includes/class-grabwp-tenancy-loader.php:381
+#: includes/class-grabwp-tenancy-loader.php:384
 msgid "This admin access link is not valid. Open the site admin again from the main site."
 msgstr "Este enlace de acceso a la administración no es válido. Abre de nuevo la administración del sitio desde el sitio principal."
 
-#: includes/class-grabwp-tenancy-loader.php:382
+#: includes/class-grabwp-tenancy-loader.php:385
 msgid "This admin access link has expired. Open the site admin again from the main site."
 msgstr "Este enlace de acceso a la administración ha caducado. Abre de nuevo la administración del sitio desde el sitio principal."
 
-#: includes/class-grabwp-tenancy-loader.php:383
+#: includes/class-grabwp-tenancy-loader.php:386
 msgid "This admin access link was made for a different site address."
 msgstr "Este enlace de acceso a la administración se creó para otra dirección de sitio."
 
-#: includes/class-grabwp-tenancy-loader.php:384
+#: includes/class-grabwp-tenancy-loader.php:387
 msgid "This site could not be identified."
 msgstr "No se ha podido identificar este sitio."
 
-#: includes/class-grabwp-tenancy-loader.php:385
+#: includes/class-grabwp-tenancy-loader.php:388
 msgid "No administrator account was found in this site. The site may not be installed yet."
 msgstr "No se ha encontrado ninguna cuenta de administrador en este sitio. Es posible que el sitio aún no esté instalado."
 
@@ -2793,63 +2793,63 @@ msgstr "Cada uno independiente, todos desde este WordPress."
 msgid "%s: Skipped"
 msgstr "%s: omitido"
 
-#: includes/class-grabwp-tenancy-status-checker.php:181
+#: includes/class-grabwp-tenancy-status-checker.php:204
 msgid "Multiple tenants.php files detected"
 msgstr "Múltiples archivos tenants.php detectados"
 
-#: includes/class-grabwp-tenancy-status-checker.php:182
+#: includes/class-grabwp-tenancy-status-checker.php:205
 msgid "Only one tenants.php is loaded at boot. Stale copies at other locations may cause confusion during debugging or migration. Remove unused copies."
 msgstr "Solo se carga un tenants.php en el arranque. Las copias obsoletas en otras ubicaciones pueden causar confusión durante la depuración o migración. Elimina las copias no utilizadas."
 
-#: includes/class-grabwp-tenancy-status-checker.php:208
+#: includes/class-grabwp-tenancy-status-checker.php:231
 msgid "Multiple global config.php files detected"
 msgstr "Múltiples archivos config.php globales detectados"
 
-#: includes/class-grabwp-tenancy-status-checker.php:209
+#: includes/class-grabwp-tenancy-status-checker.php:232
 msgid "Pro global configuration exists at both new and legacy locations. Boot loads the new path first; changes saved to the other copy are silently ignored. Remove the unused copy."
 msgstr "La configuración global de Pro existe tanto en ubicaciones nuevas como heredadas. El arranque carga la nueva ruta primero; los cambios guardados en la otra copia se ignoran silenciosamente. Elimina la copia no utilizada."
 
-#: includes/class-grabwp-tenancy-status-checker.php:219
+#: includes/class-grabwp-tenancy-status-checker.php:242
 msgid "Data directory inside uploads/"
 msgstr "Directorio de datos dentro de uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:220
+#: includes/class-grabwp-tenancy-status-checker.php:243
 msgid "Tenant data is inside wp-content/uploads/ — exposed to media upload scanners, backup tools, and CDN sync. Recommended: wp-content/grabwp-tenancy/."
 msgstr "Los datos del inquilino están dentro de wp-content/uploads/ - expuestos a escáneres de subidas de medios, herramientas de copia de seguridad y sincronización CDN. Recomendado: wp-content/grabwp-tenancy/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:229
+#: includes/class-grabwp-tenancy-status-checker.php:252
 msgid "Pro config directory inside uploads/"
 msgstr "Directorio de configuración de Pro dentro de uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:230
+#: includes/class-grabwp-tenancy-status-checker.php:253
 msgid "Pro tenant configs are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-pro/."
 msgstr "Las configuraciones de los inquilinos de Pro están dentro de wp-content/uploads/. Recomendado: wp-content/grabwp-tenancy-pro/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:240
+#: includes/class-grabwp-tenancy-status-checker.php:263
 msgid "SQLite directory inside uploads/"
 msgstr "Directorio de SQLite dentro de uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:241
+#: includes/class-grabwp-tenancy-status-checker.php:264
 msgid "SQLite databases are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-sqlite/."
 msgstr "Las bases de datos de SQLite están dentro de wp-content/uploads/. Recomendado: wp-content/grabwp-tenancy-sqlite/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:260
+#: includes/class-grabwp-tenancy-status-checker.php:283
 msgid "Directory paths hardcoded in wp-config.php"
 msgstr "Rutas de directorios codificadas en wp-config.php"
 
-#: includes/class-grabwp-tenancy-status-checker.php:261
+#: includes/class-grabwp-tenancy-status-checker.php:284
 msgid "Constants defined before load.php override all auto-detection and Pro admin directory settings."
 msgstr "Las constantes definidas antes de load.php anulan toda la detección automática y los ajustes del directorio de administración de Pro."
 
-#: includes/class-grabwp-tenancy-status-checker.php:276
+#: includes/class-grabwp-tenancy-status-checker.php:299
 msgid "Multiple tenant-aliases.php files detected"
 msgstr "Múltiples archivos tenant-aliases.php detectados"
 
-#: includes/class-grabwp-tenancy-status-checker.php:277
+#: includes/class-grabwp-tenancy-status-checker.php:300
 msgid "Only the copy at the active base directory is loaded. Remove stale copies to prevent confusion."
 msgstr "Solo se carga la copia en el directorio base activo. Elimina las copias obsoletas para evitar confusiones."
 
-#: includes/class-grabwp-tenancy-status-checker.php:293
+#: includes/class-grabwp-tenancy-status-checker.php:316
 msgid "Unknown"
 msgstr "Desconocido"
 
@@ -3224,3 +3224,16 @@ msgstr "No se ha podido crear la etiqueta."
 #: includes/class-grabwp-tenancy-tenant-tags-admin.php:251
 msgid "Security check failed. Reload the page and try again."
 msgstr "La comprobación de seguridad ha fallado. Recarga la página e inténtalo de nuevo."
+
+#: admin/views/partials/system-check.php:77
+msgid "Shared SEO files"
+msgstr "Archivos SEO compartidos"
+
+#: admin/views/partials/system-check.php:80
+#, php-format
+msgid "These files in the site root are served to every site (main and all tenants): %s. Remove them or move the content into each site's SEO plugin settings."
+msgstr "Estos archivos en la raíz del sitio se sirven a todos los sitios (el principal y todos los tenants): %s. Elimínalos o mueve su contenido a los ajustes del plugin de SEO de cada sitio."
+
+#: admin/views/partials/system-check.php:82
+msgid "No shared crawl files found in the site root."
+msgstr "No se encontraron archivos de rastreo compartidos en la raíz del sitio."

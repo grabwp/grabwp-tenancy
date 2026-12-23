@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-01T09:49:28+00:00\n"
-"PO-Revision-Date: 2026-11-07 19:28+0000\n"
+"PO-Revision-Date: 2026-12-22 17:01+0000\n"
 "Language: zh_CN\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: grabwp-tenancy\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: admin/views/tenants.php:16
 #: includes/class-grabwp-tenancy-admin.php:273
 #: includes/class-grabwp-tenancy-admin.php:550
-#: includes/class-grabwp-tenancy-diagnostics.php:291
+#: includes/class-grabwp-tenancy-diagnostics.php:315
 msgid "GrabWP Tenancy"
 msgstr "GrabWP Tenancy"
 
@@ -140,13 +140,13 @@ msgstr "有域名的站点使用域名打开；没有域名的站点使用路径
 #: admin/views/partials/routing-mode-options.php:28
 #: admin/views/partials/settings-routing.php:43
 #: admin/views/setup-steps/routing.php:78
-#: includes/class-grabwp-tenancy-diagnostics.php:215
+#: includes/class-grabwp-tenancy-diagnostics.php:239
 msgid "Routing mode"
 msgstr "路由模式"
 
 #: admin/views/partials/settings-field-rows.php:43
 #: admin/views/partials/settings-management.php:37
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 msgid "Yes"
 msgstr "是"
 
@@ -174,7 +174,7 @@ msgid "Not saved yet. Your sites use Path and domain, the behaviour from before 
 msgstr "尚未保存。您的站点当前使用“路径和域名”模式，即推出路由模式之前的默认方式。"
 
 #: admin/views/partials/settings-routing.php:63
-#: includes/class-grabwp-tenancy-diagnostics.php:216
+#: includes/class-grabwp-tenancy-diagnostics.php:240
 msgid "Path prefix"
 msgstr "路径前缀"
 
@@ -787,34 +787,34 @@ msgstr "没有最近的结果。使用\"重新检查\"测试此服务器能否�
 msgid "This server cannot open its own address, so new sites must be installed in the browser. Check firewall, basic auth, or the server routing rules."
 msgstr "此服务器无法访问自己的地址，因此新站点必须在浏览器中安装。请检查防火墙、基本认证或服务器路由规则。"
 
-#: admin/views/partials/system-check.php:79
+#: admin/views/partials/system-check.php:90
 msgid "System Information"
 msgstr "系统信息"
 
 #. translators: 1: WordPress version, 2: PHP version, 3: server software label
-#: admin/views/partials/system-check.php:84
+#: admin/views/partials/system-check.php:95
 #, php-format
 msgid "WP %1$s · PHP %2$s · %3$s"
 msgstr "WP %1$s · PHP %2$s · %3$s"
 
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 #: admin/views/status-base.php:119
 msgid "No"
 msgstr "否"
 
-#: admin/views/partials/system-check.php:102
+#: admin/views/partials/system-check.php:113
 msgid "Not set"
 msgstr "未设置"
 
-#: admin/views/partials/system-check.php:127
+#: admin/views/partials/system-check.php:138
 msgid "Support diagnostics"
 msgstr "支持诊断"
 
-#: admin/views/partials/system-check.php:128
+#: admin/views/partials/system-check.php:139
 msgid "Copies a summary of these checks, the System Information and the last lines of the GrabWP and WordPress debug logs to your clipboard. Passwords, keys, salts, emails and file paths are left out. Nothing is sent anywhere: paste it into your support request."
 msgstr "将这些检查的摘要、系统信息以及 GrabWP 和 WordPress 调试日志的最后几行复制到剪贴板。密码、密钥、盐值、电子邮件和文件路径均不包含在内。不会发送任何内容：请将其粘贴到您的支持请求中。"
 
-#: admin/views/partials/system-check.php:130
+#: admin/views/partials/system-check.php:141
 msgid "Copy diagnostics"
 msgstr "复制诊断信息"
 
@@ -1186,7 +1186,7 @@ msgstr "新站点的管理员账户将使用此邮箱。"
 
 #: admin/views/setup-steps/site.php:121
 #: admin/views/tenant-create.php:137
-#: includes/class-grabwp-tenancy-diagnostics.php:296
+#: includes/class-grabwp-tenancy-diagnostics.php:320
 msgid "WordPress"
 msgstr "WordPress"
 
@@ -1415,7 +1415,7 @@ msgid "Base Plugin"
 msgstr "基础插件"
 
 #: admin/views/status.php:59
-#: includes/class-grabwp-tenancy-diagnostics.php:213
+#: includes/class-grabwp-tenancy-diagnostics.php:237
 msgid "Pro Plugin"
 msgstr "Pro 插件"
 
@@ -2040,239 +2040,239 @@ msgstr "诊断仅在主站点可用。"
 msgid "Sorry, you are not allowed to read diagnostics."
 msgstr "抱歉，您无权读取诊断信息。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:212
+#: includes/class-grabwp-tenancy-diagnostics.php:236
 msgid "Base Plugin Version"
 msgstr "基础插件版本"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:214
+#: includes/class-grabwp-tenancy-diagnostics.php:238
 msgid "Registered Tenants"
 msgstr "已注册的租户"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 #, php-format
 msgid "%1$s, %2$s"
 msgstr "%1$s, %2$s"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Active"
 msgstr "已启用"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Inactive"
 msgstr "未启用"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:225
+#: includes/class-grabwp-tenancy-diagnostics.php:249
 msgid "Web Server"
 msgstr "Web 服务器"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:227
+#: includes/class-grabwp-tenancy-diagnostics.php:251
 msgid ".htaccess files are not used by Nginx. Configure tenant routing in your server block instead."
 msgstr "Nginx 不使用 .htaccess 文件。请改为在 server 块中配置租户路由。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "mod_rewrite"
 msgstr "mod_rewrite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Cannot detect (apache_get_modules unavailable)"
 msgstr "无法检测（apache_get_modules 不可用）"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Path routing requires mod_rewrite. Query string routing (?site=id) will be used as fallback."
 msgstr "路径路由需要 mod_rewrite。查询字符串路由（?site=id）将作为回退使用。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:236
+#: includes/class-grabwp-tenancy-diagnostics.php:260
 msgid "PHP Version"
 msgstr "PHP 版本"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:237
+#: includes/class-grabwp-tenancy-diagnostics.php:261
 msgid "PHP SAPI"
 msgstr "PHP SAPI"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:238
+#: includes/class-grabwp-tenancy-diagnostics.php:262
 msgid "PHP memory limit"
 msgstr "PHP 内存限制"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:239
+#: includes/class-grabwp-tenancy-diagnostics.php:263
 msgid "PHP time limit"
 msgstr "PHP 时间限制"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:240
+#: includes/class-grabwp-tenancy-diagnostics.php:264
 msgid "Max upload size"
 msgstr "最大上传大小"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:241
+#: includes/class-grabwp-tenancy-diagnostics.php:265
 msgid "PHP post max size"
 msgstr "PHP POST 最大大小"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "Sodium"
 msgstr "Sodium"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "GrabWP Pro needs it to encrypt tenant database passwords."
 msgstr "GrabWP Pro 需要它来加密租户数据库密码。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "symlink()"
 msgstr "symlink()"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "GrabWP Pro needs it for domain links."
 msgstr "GrabWP Pro 需要它来创建域名链接。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "ZipArchive"
 msgstr "ZipArchive"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "Backups, restores and add-on installs need it."
 msgstr "备份、恢复和附加组件安装需要它。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "PDO SQLite"
 msgstr "PDO SQLite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "Tenants with SQLite databases need it."
 msgstr "使用 SQLite 数据库的租户需要它。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "Tokenizer"
 msgstr "Tokenizer"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "The wp-config.php checks need it."
 msgstr "wp-config.php 检查需要它。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "SimpleXML"
 msgstr "SimpleXML"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "Backups to S3 storage need it."
 msgstr "备份到 S3 存储需要它。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:260
+#: includes/class-grabwp-tenancy-diagnostics.php:284
 msgid "OPcache"
 msgstr "OPcache"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:261
+#: includes/class-grabwp-tenancy-diagnostics.php:285
 msgid "cURL"
 msgstr "cURL"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:262
+#: includes/class-grabwp-tenancy-diagnostics.php:286
 msgid "mbstring"
 msgstr "mbstring"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:267
+#: includes/class-grabwp-tenancy-diagnostics.php:291
 msgid "Custom file"
 msgstr "自定义文件"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:276
+#: includes/class-grabwp-tenancy-diagnostics.php:300
 msgid "WordPress directory"
 msgstr "WordPress 目录"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:277
+#: includes/class-grabwp-tenancy-diagnostics.php:301
 msgid "wp-content directory"
 msgstr "wp-content 目录"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:278
+#: includes/class-grabwp-tenancy-diagnostics.php:302
 msgid "Plugins directory"
 msgstr "插件目录"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:279
+#: includes/class-grabwp-tenancy-diagnostics.php:303
 msgid "Uploads directory"
 msgstr "上传目录"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "MU-Plugins Dir Writable"
 msgstr "MU-Plugins 目录可写"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "Auto-install of MU-plugin will not work. Manual installation required."
 msgstr "自动安装 MU-plugin 将不起作用。需要手动安装。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Data Dir Writable"
 msgstr "数据目录可写"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Plugin needs write access to create tenant directories and manage configuration files."
 msgstr "插件需要写入权限以创建租户目录和管理配置文件。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:298
+#: includes/class-grabwp-tenancy-diagnostics.php:322
 msgid "WordPress Version"
 msgstr "WordPress 版本"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:299
+#: includes/class-grabwp-tenancy-diagnostics.php:323
 msgid "Site language"
 msgstr "站点语言"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:300
+#: includes/class-grabwp-tenancy-diagnostics.php:324
 msgid "Environment type"
 msgstr "环境类型"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:301
+#: includes/class-grabwp-tenancy-diagnostics.php:325
 msgid "Permalink structure"
 msgstr "固定链接结构"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:302
+#: includes/class-grabwp-tenancy-diagnostics.php:326
 msgid "HTTPS"
 msgstr "HTTPS"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "WordPress Multisite"
 msgstr "WordPress 多站点"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "GrabWP Tenancy is not designed for Multisite."
 msgstr "GrabWP Tenancy 并非为多站点设计。"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:304
+#: includes/class-grabwp-tenancy-diagnostics.php:328
 msgid "Object cache drop-in"
 msgstr "对象缓存 drop-in"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:305
+#: includes/class-grabwp-tenancy-diagnostics.php:329
 msgid "Page cache drop-in"
 msgstr "页面缓存 drop-in"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:310
+#: includes/class-grabwp-tenancy-diagnostics.php:334
 msgid "Server"
 msgstr "服务器"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:315
+#: includes/class-grabwp-tenancy-diagnostics.php:339
 msgid "PHP extensions"
 msgstr "PHP 扩展"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:320
+#: includes/class-grabwp-tenancy-diagnostics.php:344
 msgid "Database"
 msgstr "数据库"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:322
+#: includes/class-grabwp-tenancy-diagnostics.php:346
 msgid "Database Engine"
 msgstr "数据库引擎"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:323
+#: includes/class-grabwp-tenancy-diagnostics.php:347
 msgid "Database server version"
 msgstr "数据库服务器版本"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:324
+#: includes/class-grabwp-tenancy-diagnostics.php:348
 msgid "Table prefix"
 msgstr "表前缀"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:325
+#: includes/class-grabwp-tenancy-diagnostics.php:349
 msgid "Database charset"
 msgstr "数据库字符集"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:330
+#: includes/class-grabwp-tenancy-diagnostics.php:354
 msgid "WordPress constants"
 msgstr "WordPress 常量"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:335
+#: includes/class-grabwp-tenancy-diagnostics.php:359
 msgid "Writable directories"
 msgstr "可写目录"
 
@@ -2434,23 +2434,23 @@ msgstr "详情请查看 grabwp_debug.log。如需有意移除某个 GrabWP 代�
 msgid "Dismiss"
 msgstr "忽略"
 
-#: includes/class-grabwp-tenancy-loader.php:381
+#: includes/class-grabwp-tenancy-loader.php:384
 msgid "This admin access link is not valid. Open the site admin again from the main site."
 msgstr "此管理后台访问链接无效。请从主站点重新打开该站点的管理后台。"
 
-#: includes/class-grabwp-tenancy-loader.php:382
+#: includes/class-grabwp-tenancy-loader.php:385
 msgid "This admin access link has expired. Open the site admin again from the main site."
 msgstr "此管理后台访问链接已过期。请从主站点重新打开该站点的管理后台。"
 
-#: includes/class-grabwp-tenancy-loader.php:383
+#: includes/class-grabwp-tenancy-loader.php:386
 msgid "This admin access link was made for a different site address."
 msgstr "此管理后台访问链接是为其他站点地址生成的。"
 
-#: includes/class-grabwp-tenancy-loader.php:384
+#: includes/class-grabwp-tenancy-loader.php:387
 msgid "This site could not be identified."
 msgstr "无法识别此站点。"
 
-#: includes/class-grabwp-tenancy-loader.php:385
+#: includes/class-grabwp-tenancy-loader.php:388
 msgid "No administrator account was found in this site. The site may not be installed yet."
 msgstr "在此站点中未找到管理员账户。该站点可能尚未安装完成。"
 
@@ -2788,63 +2788,63 @@ msgstr "彼此独立，全部源自此 WordPress。"
 msgid "%s: Skipped"
 msgstr "%s：已跳过"
 
-#: includes/class-grabwp-tenancy-status-checker.php:181
+#: includes/class-grabwp-tenancy-status-checker.php:204
 msgid "Multiple tenants.php files detected"
 msgstr "检测到多个 tenants.php 文件"
 
-#: includes/class-grabwp-tenancy-status-checker.php:182
+#: includes/class-grabwp-tenancy-status-checker.php:205
 msgid "Only one tenants.php is loaded at boot. Stale copies at other locations may cause confusion during debugging or migration. Remove unused copies."
 msgstr "启动时仅加载一个 tenants.php。其他位置的过时副本可能会在调试或迁移过程中引起混乱。请删除未使用的副本。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:208
+#: includes/class-grabwp-tenancy-status-checker.php:231
 msgid "Multiple global config.php files detected"
 msgstr "检测到多个全局 config.php 文件"
 
-#: includes/class-grabwp-tenancy-status-checker.php:209
+#: includes/class-grabwp-tenancy-status-checker.php:232
 msgid "Pro global configuration exists at both new and legacy locations. Boot loads the new path first; changes saved to the other copy are silently ignored. Remove the unused copy."
 msgstr "Pro 全局配置同时存在于新位置和旧位置。启动时优先加载新路径；保存到另一个副本的更改将被静默忽略。请删除未使用的副本。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:219
+#: includes/class-grabwp-tenancy-status-checker.php:242
 msgid "Data directory inside uploads/"
 msgstr "数据目录位于 uploads/ 内部"
 
-#: includes/class-grabwp-tenancy-status-checker.php:220
+#: includes/class-grabwp-tenancy-status-checker.php:243
 msgid "Tenant data is inside wp-content/uploads/ — exposed to media upload scanners, backup tools, and CDN sync. Recommended: wp-content/grabwp-tenancy/."
 msgstr "租户数据位于 wp-content/uploads/ 内部，暴露给媒体上传扫描器、备份工具和 CDN 同步。推荐：wp-content/grabwp-tenancy/。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:229
+#: includes/class-grabwp-tenancy-status-checker.php:252
 msgid "Pro config directory inside uploads/"
 msgstr "Pro 配置目录位于 uploads/ 内部"
 
-#: includes/class-grabwp-tenancy-status-checker.php:230
+#: includes/class-grabwp-tenancy-status-checker.php:253
 msgid "Pro tenant configs are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-pro/."
 msgstr "Pro 租户配置位于 wp-content/uploads/ 内部。推荐：wp-content/grabwp-tenancy-pro/。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:240
+#: includes/class-grabwp-tenancy-status-checker.php:263
 msgid "SQLite directory inside uploads/"
 msgstr "SQLite 目录位于 uploads/ 内部"
 
-#: includes/class-grabwp-tenancy-status-checker.php:241
+#: includes/class-grabwp-tenancy-status-checker.php:264
 msgid "SQLite databases are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-sqlite/."
 msgstr "SQLite 数据库位于 wp-content/uploads/ 内部。推荐：wp-content/grabwp-tenancy-sqlite/。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:260
+#: includes/class-grabwp-tenancy-status-checker.php:283
 msgid "Directory paths hardcoded in wp-config.php"
 msgstr "wp-config.php 中硬编码了目录路径"
 
-#: includes/class-grabwp-tenancy-status-checker.php:261
+#: includes/class-grabwp-tenancy-status-checker.php:284
 msgid "Constants defined before load.php override all auto-detection and Pro admin directory settings."
 msgstr "在 load.php 之前定义的常量会覆盖所有自动检测和 Pro 管理目录设置。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:276
+#: includes/class-grabwp-tenancy-status-checker.php:299
 msgid "Multiple tenant-aliases.php files detected"
 msgstr "检测到多个 tenant-aliases.php 文件"
 
-#: includes/class-grabwp-tenancy-status-checker.php:277
+#: includes/class-grabwp-tenancy-status-checker.php:300
 msgid "Only the copy at the active base directory is loaded. Remove stale copies to prevent confusion."
 msgstr "仅加载活动基础目录中的副本。请删除过时的副本以防混淆。"
 
-#: includes/class-grabwp-tenancy-status-checker.php:293
+#: includes/class-grabwp-tenancy-status-checker.php:316
 msgid "Unknown"
 msgstr "未知"
 
@@ -3217,3 +3217,16 @@ msgstr "无法创建该标签。"
 #: includes/class-grabwp-tenancy-tenant-tags-admin.php:251
 msgid "Security check failed. Reload the page and try again."
 msgstr "安全检查失败。请重新加载页面后重试。"
+
+#: admin/views/partials/system-check.php:77
+msgid "Shared SEO files"
+msgstr "共享 SEO 文件"
+
+#: admin/views/partials/system-check.php:80
+#, php-format
+msgid "These files in the site root are served to every site (main and all tenants): %s. Remove them or move the content into each site's SEO plugin settings."
+msgstr "站点根目录中的以下文件会提供给每个站点（主站点及所有租户）：%s。请将其移除，或将内容移至各站点的 SEO 插件设置中。"
+
+#: admin/views/partials/system-check.php:82
+msgid "No shared crawl files found in the site root."
+msgstr "站点根目录中未找到共享抓取文件。"

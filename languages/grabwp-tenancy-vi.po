@@ -8,7 +8,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "POT-Creation-Date: 2026-11-01T09:49:28+00:00\n"
-"PO-Revision-Date: 2026-11-07 19:28+0000\n"
+"PO-Revision-Date: 2026-12-22 16:57+0000\n"
 "Language: vi\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: grabwp-tenancy\n"
@@ -20,7 +20,7 @@ msgstr ""
 #: admin/views/tenants.php:16
 #: includes/class-grabwp-tenancy-admin.php:273
 #: includes/class-grabwp-tenancy-admin.php:550
-#: includes/class-grabwp-tenancy-diagnostics.php:291
+#: includes/class-grabwp-tenancy-diagnostics.php:315
 msgid "GrabWP Tenancy"
 msgstr "GrabWP Tenancy"
 
@@ -140,13 +140,13 @@ msgstr "Trang web có tên miền sẽ mở trên tên miền đó; trang web ch
 #: admin/views/partials/routing-mode-options.php:28
 #: admin/views/partials/settings-routing.php:43
 #: admin/views/setup-steps/routing.php:78
-#: includes/class-grabwp-tenancy-diagnostics.php:215
+#: includes/class-grabwp-tenancy-diagnostics.php:239
 msgid "Routing mode"
 msgstr "Chế độ định tuyến"
 
 #: admin/views/partials/settings-field-rows.php:43
 #: admin/views/partials/settings-management.php:37
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 msgid "Yes"
 msgstr "Có"
 
@@ -174,7 +174,7 @@ msgid "Not saved yet. Your sites use Path and domain, the behaviour from before 
 msgstr "Chưa được lưu. Các trang web của bạn đang dùng chế độ Đường dẫn và tên miền, theo cách hoạt động trước khi có chế độ định tuyến."
 
 #: admin/views/partials/settings-routing.php:63
-#: includes/class-grabwp-tenancy-diagnostics.php:216
+#: includes/class-grabwp-tenancy-diagnostics.php:240
 msgid "Path prefix"
 msgstr "Tiền tố đường dẫn"
 
@@ -787,34 +787,34 @@ msgstr "Chưa có kết quả gần đây. Dùng Kiểm tra lại để xem máy
 msgid "This server cannot open its own address, so new sites must be installed in the browser. Check firewall, basic auth, or the server routing rules."
 msgstr "Máy chủ này không thể mở địa chỉ của chính nó, vì vậy các trang web mới phải được cài đặt trong trình duyệt. Hãy kiểm tra tường lửa, basic auth hoặc quy tắc định tuyến của máy chủ."
 
-#: admin/views/partials/system-check.php:79
+#: admin/views/partials/system-check.php:90
 msgid "System Information"
 msgstr "Thông tin hệ thống"
 
 #. translators: 1: WordPress version, 2: PHP version, 3: server software label
-#: admin/views/partials/system-check.php:84
+#: admin/views/partials/system-check.php:95
 #, php-format
 msgid "WP %1$s · PHP %2$s · %3$s"
 msgstr "WP %1$s · PHP %2$s · %3$s"
 
-#: admin/views/partials/system-check.php:100
+#: admin/views/partials/system-check.php:111
 #: admin/views/status-base.php:119
 msgid "No"
 msgstr "Không"
 
-#: admin/views/partials/system-check.php:102
+#: admin/views/partials/system-check.php:113
 msgid "Not set"
 msgstr "Chưa đặt"
 
-#: admin/views/partials/system-check.php:127
+#: admin/views/partials/system-check.php:138
 msgid "Support diagnostics"
 msgstr "Chẩn đoán hỗ trợ"
 
-#: admin/views/partials/system-check.php:128
+#: admin/views/partials/system-check.php:139
 msgid "Copies a summary of these checks, the System Information and the last lines of the GrabWP and WordPress debug logs to your clipboard. Passwords, keys, salts, emails and file paths are left out. Nothing is sent anywhere: paste it into your support request."
 msgstr "Sao chép vào bộ nhớ tạm bản tóm tắt các kiểm tra này, Thông tin hệ thống và các dòng cuối của nhật ký gỡ lỗi GrabWP và WordPress. Mật khẩu, khóa, salt, email và đường dẫn tệp được loại bỏ. Không có gì được gửi đi: hãy dán vào yêu cầu hỗ trợ của bạn."
 
-#: admin/views/partials/system-check.php:130
+#: admin/views/partials/system-check.php:141
 msgid "Copy diagnostics"
 msgstr "Sao chép chẩn đoán"
 
@@ -1186,7 +1186,7 @@ msgstr "Tài khoản quản trị viên của trang web mới sẽ sử dụng e
 
 #: admin/views/setup-steps/site.php:121
 #: admin/views/tenant-create.php:137
-#: includes/class-grabwp-tenancy-diagnostics.php:296
+#: includes/class-grabwp-tenancy-diagnostics.php:320
 msgid "WordPress"
 msgstr "WordPress"
 
@@ -1415,7 +1415,7 @@ msgid "Base Plugin"
 msgstr "Plugin cơ bản"
 
 #: admin/views/status.php:59
-#: includes/class-grabwp-tenancy-diagnostics.php:213
+#: includes/class-grabwp-tenancy-diagnostics.php:237
 msgid "Pro Plugin"
 msgstr "Plugin Pro"
 
@@ -2040,239 +2040,239 @@ msgstr "Chẩn đoán chỉ có trên trang chính."
 msgid "Sorry, you are not allowed to read diagnostics."
 msgstr "Xin lỗi, bạn không có quyền đọc chẩn đoán."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:212
+#: includes/class-grabwp-tenancy-diagnostics.php:236
 msgid "Base Plugin Version"
 msgstr "Phiên bản plugin cơ bản"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:214
+#: includes/class-grabwp-tenancy-diagnostics.php:238
 msgid "Registered Tenants"
 msgstr "Tenant đã đăng ký"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 #, php-format
 msgid "%1$s, %2$s"
 msgstr "%1$s, %2$s"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Active"
 msgstr "Kích hoạt"
 
 #. translators: 1: plugin version, 2: Active or Inactive
-#: includes/class-grabwp-tenancy-diagnostics.php:221
+#: includes/class-grabwp-tenancy-diagnostics.php:245
 msgid "Inactive"
 msgstr "Không kích hoạt"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:225
+#: includes/class-grabwp-tenancy-diagnostics.php:249
 msgid "Web Server"
 msgstr "Máy chủ web"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:227
+#: includes/class-grabwp-tenancy-diagnostics.php:251
 msgid ".htaccess files are not used by Nginx. Configure tenant routing in your server block instead."
 msgstr "Nginx không sử dụng tệp .htaccess. Hãy cấu hình định tuyến tenant trong khối server."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "mod_rewrite"
 msgstr "mod_rewrite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Cannot detect (apache_get_modules unavailable)"
 msgstr "Không thể phát hiện (apache_get_modules không khả dụng)"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:231
+#: includes/class-grabwp-tenancy-diagnostics.php:255
 msgid "Path routing requires mod_rewrite. Query string routing (?site=id) will be used as fallback."
 msgstr "Định tuyến đường dẫn yêu cầu mod_rewrite. Định tuyến chuỗi truy vấn (?site=id) sẽ được sử dụng làm dự phòng."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:236
+#: includes/class-grabwp-tenancy-diagnostics.php:260
 msgid "PHP Version"
 msgstr "Phiên bản PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:237
+#: includes/class-grabwp-tenancy-diagnostics.php:261
 msgid "PHP SAPI"
 msgstr "PHP SAPI"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:238
+#: includes/class-grabwp-tenancy-diagnostics.php:262
 msgid "PHP memory limit"
 msgstr "Giới hạn bộ nhớ PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:239
+#: includes/class-grabwp-tenancy-diagnostics.php:263
 msgid "PHP time limit"
 msgstr "Giới hạn thời gian PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:240
+#: includes/class-grabwp-tenancy-diagnostics.php:264
 msgid "Max upload size"
 msgstr "Kích thước tải lên tối đa"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:241
+#: includes/class-grabwp-tenancy-diagnostics.php:265
 msgid "PHP post max size"
 msgstr "Kích thước POST tối đa của PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "Sodium"
 msgstr "Sodium"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:254
+#: includes/class-grabwp-tenancy-diagnostics.php:278
 msgid "GrabWP Pro needs it to encrypt tenant database passwords."
 msgstr "GrabWP Pro cần nó để mã hóa mật khẩu cơ sở dữ liệu của tenant."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "symlink()"
 msgstr "symlink()"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:255
+#: includes/class-grabwp-tenancy-diagnostics.php:279
 msgid "GrabWP Pro needs it for domain links."
 msgstr "GrabWP Pro cần nó cho liên kết tên miền."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "ZipArchive"
 msgstr "ZipArchive"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:256
+#: includes/class-grabwp-tenancy-diagnostics.php:280
 msgid "Backups, restores and add-on installs need it."
 msgstr "Sao lưu, khôi phục và cài đặt tiện ích bổ sung cần nó."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "PDO SQLite"
 msgstr "PDO SQLite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:257
+#: includes/class-grabwp-tenancy-diagnostics.php:281
 msgid "Tenants with SQLite databases need it."
 msgstr "Các tenant dùng cơ sở dữ liệu SQLite cần nó."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "Tokenizer"
 msgstr "Tokenizer"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:258
+#: includes/class-grabwp-tenancy-diagnostics.php:282
 msgid "The wp-config.php checks need it."
 msgstr "Các kiểm tra wp-config.php cần nó."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "SimpleXML"
 msgstr "SimpleXML"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:259
+#: includes/class-grabwp-tenancy-diagnostics.php:283
 msgid "Backups to S3 storage need it."
 msgstr "Sao lưu lên bộ nhớ S3 cần nó."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:260
+#: includes/class-grabwp-tenancy-diagnostics.php:284
 msgid "OPcache"
 msgstr "OPcache"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:261
+#: includes/class-grabwp-tenancy-diagnostics.php:285
 msgid "cURL"
 msgstr "cURL"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:262
+#: includes/class-grabwp-tenancy-diagnostics.php:286
 msgid "mbstring"
 msgstr "mbstring"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:267
+#: includes/class-grabwp-tenancy-diagnostics.php:291
 msgid "Custom file"
 msgstr "Tệp tùy chỉnh"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:276
+#: includes/class-grabwp-tenancy-diagnostics.php:300
 msgid "WordPress directory"
 msgstr "Thư mục WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:277
+#: includes/class-grabwp-tenancy-diagnostics.php:301
 msgid "wp-content directory"
 msgstr "Thư mục wp-content"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:278
+#: includes/class-grabwp-tenancy-diagnostics.php:302
 msgid "Plugins directory"
 msgstr "Thư mục plugin"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:279
+#: includes/class-grabwp-tenancy-diagnostics.php:303
 msgid "Uploads directory"
 msgstr "Thư mục tải lên"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "MU-Plugins Dir Writable"
 msgstr "Thư mục MU-Plugins có thể ghi"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:285
+#: includes/class-grabwp-tenancy-diagnostics.php:309
 msgid "Auto-install of MU-plugin will not work. Manual installation required."
 msgstr "Tự động cài đặt MU-plugin sẽ không hoạt động. Cần cài đặt thủ công."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Data Dir Writable"
 msgstr "Thư mục dữ liệu có thể ghi"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:286
+#: includes/class-grabwp-tenancy-diagnostics.php:310
 msgid "Plugin needs write access to create tenant directories and manage configuration files."
 msgstr "Plugin cần quyền ghi để tạo thư mục tenant và quản lý tệp cấu hình."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:298
+#: includes/class-grabwp-tenancy-diagnostics.php:322
 msgid "WordPress Version"
 msgstr "Phiên bản WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:299
+#: includes/class-grabwp-tenancy-diagnostics.php:323
 msgid "Site language"
 msgstr "Ngôn ngữ trang web"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:300
+#: includes/class-grabwp-tenancy-diagnostics.php:324
 msgid "Environment type"
 msgstr "Loại môi trường"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:301
+#: includes/class-grabwp-tenancy-diagnostics.php:325
 msgid "Permalink structure"
 msgstr "Cấu trúc đường dẫn tĩnh"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:302
+#: includes/class-grabwp-tenancy-diagnostics.php:326
 msgid "HTTPS"
 msgstr "HTTPS"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "WordPress Multisite"
 msgstr "WordPress Multisite"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:303
+#: includes/class-grabwp-tenancy-diagnostics.php:327
 msgid "GrabWP Tenancy is not designed for Multisite."
 msgstr "GrabWP Tenancy không được thiết kế cho Multisite."
 
-#: includes/class-grabwp-tenancy-diagnostics.php:304
+#: includes/class-grabwp-tenancy-diagnostics.php:328
 msgid "Object cache drop-in"
 msgstr "Drop-in bộ nhớ đệm đối tượng"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:305
+#: includes/class-grabwp-tenancy-diagnostics.php:329
 msgid "Page cache drop-in"
 msgstr "Drop-in bộ nhớ đệm trang"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:310
+#: includes/class-grabwp-tenancy-diagnostics.php:334
 msgid "Server"
 msgstr "Máy chủ"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:315
+#: includes/class-grabwp-tenancy-diagnostics.php:339
 msgid "PHP extensions"
 msgstr "Tiện ích mở rộng PHP"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:320
+#: includes/class-grabwp-tenancy-diagnostics.php:344
 msgid "Database"
 msgstr "Cơ sở dữ liệu"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:322
+#: includes/class-grabwp-tenancy-diagnostics.php:346
 msgid "Database Engine"
 msgstr "Công cụ cơ sở dữ liệu"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:323
+#: includes/class-grabwp-tenancy-diagnostics.php:347
 msgid "Database server version"
 msgstr "Phiên bản máy chủ cơ sở dữ liệu"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:324
+#: includes/class-grabwp-tenancy-diagnostics.php:348
 msgid "Table prefix"
 msgstr "Tiền tố bảng"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:325
+#: includes/class-grabwp-tenancy-diagnostics.php:349
 msgid "Database charset"
 msgstr "Bộ ký tự cơ sở dữ liệu"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:330
+#: includes/class-grabwp-tenancy-diagnostics.php:354
 msgid "WordPress constants"
 msgstr "Hằng số WordPress"
 
-#: includes/class-grabwp-tenancy-diagnostics.php:335
+#: includes/class-grabwp-tenancy-diagnostics.php:359
 msgid "Writable directories"
 msgstr "Thư mục có quyền ghi"
 
@@ -2434,23 +2434,23 @@ msgstr "Xem grabwp_debug.log để biết chi tiết. Để chủ động xóa m
 msgid "Dismiss"
 msgstr "Bỏ qua"
 
-#: includes/class-grabwp-tenancy-loader.php:381
+#: includes/class-grabwp-tenancy-loader.php:384
 msgid "This admin access link is not valid. Open the site admin again from the main site."
 msgstr "Liên kết truy cập quản trị này không hợp lệ. Hãy mở lại trang quản trị từ trang chính."
 
-#: includes/class-grabwp-tenancy-loader.php:382
+#: includes/class-grabwp-tenancy-loader.php:385
 msgid "This admin access link has expired. Open the site admin again from the main site."
 msgstr "Liên kết truy cập quản trị này đã hết hạn. Hãy mở lại trang quản trị từ trang chính."
 
-#: includes/class-grabwp-tenancy-loader.php:383
+#: includes/class-grabwp-tenancy-loader.php:386
 msgid "This admin access link was made for a different site address."
 msgstr "Liên kết truy cập quản trị này được tạo cho một địa chỉ trang web khác."
 
-#: includes/class-grabwp-tenancy-loader.php:384
+#: includes/class-grabwp-tenancy-loader.php:387
 msgid "This site could not be identified."
 msgstr "Không thể xác định trang web này."
 
-#: includes/class-grabwp-tenancy-loader.php:385
+#: includes/class-grabwp-tenancy-loader.php:388
 msgid "No administrator account was found in this site. The site may not be installed yet."
 msgstr "Không tìm thấy tài khoản quản trị viên nào trên trang web này. Có thể trang web chưa được cài đặt."
 
@@ -2788,63 +2788,63 @@ msgstr "Mỗi trang hoạt động riêng biệt, tất cả từ chính WordPre
 msgid "%s: Skipped"
 msgstr "%s: Đã bỏ qua"
 
-#: includes/class-grabwp-tenancy-status-checker.php:181
+#: includes/class-grabwp-tenancy-status-checker.php:204
 msgid "Multiple tenants.php files detected"
 msgstr "Phát hiện nhiều file tenants.php"
 
-#: includes/class-grabwp-tenancy-status-checker.php:182
+#: includes/class-grabwp-tenancy-status-checker.php:205
 msgid "Only one tenants.php is loaded at boot. Stale copies at other locations may cause confusion during debugging or migration. Remove unused copies."
 msgstr "Chỉ có một file tenants.php được tải lúc khởi động. Các bản sao cũ ở các vị trí khác có thể gây nhầm lẫn trong quá trình gỡ lỗi hoặc di chuyển. Hãy xóa các bản sao không dùng đến."
 
-#: includes/class-grabwp-tenancy-status-checker.php:208
+#: includes/class-grabwp-tenancy-status-checker.php:231
 msgid "Multiple global config.php files detected"
 msgstr "Phát hiện nhiều file config.php toàn cục"
 
-#: includes/class-grabwp-tenancy-status-checker.php:209
+#: includes/class-grabwp-tenancy-status-checker.php:232
 msgid "Pro global configuration exists at both new and legacy locations. Boot loads the new path first; changes saved to the other copy are silently ignored. Remove the unused copy."
 msgstr "Cấu hình toàn cục Pro tồn tại ở cả vị trí mới và cũ. Quá trình khởi động tải đường dẫn mới trước tiên; những thay đổi lưu vào bản sao kia sẽ bị bỏ qua. Hãy xóa bản sao không dùng đến."
 
-#: includes/class-grabwp-tenancy-status-checker.php:219
+#: includes/class-grabwp-tenancy-status-checker.php:242
 msgid "Data directory inside uploads/"
 msgstr "Thư mục dữ liệu nằm trong uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:220
+#: includes/class-grabwp-tenancy-status-checker.php:243
 msgid "Tenant data is inside wp-content/uploads/ — exposed to media upload scanners, backup tools, and CDN sync. Recommended: wp-content/grabwp-tenancy/."
 msgstr "Dữ liệu tenant nằm trong thư mục wp-content/uploads/ - hiển thị đối với trình quét tải lên phương tiện, công cụ sao lưu và đồng bộ CDN. Khuyên dùng: wp-content/grabwp-tenancy/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:229
+#: includes/class-grabwp-tenancy-status-checker.php:252
 msgid "Pro config directory inside uploads/"
 msgstr "Thư mục cấu hình Pro nằm trong uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:230
+#: includes/class-grabwp-tenancy-status-checker.php:253
 msgid "Pro tenant configs are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-pro/."
 msgstr "Cấu hình tenant Pro nằm trong wp-content/uploads/. Khuyên dùng: wp-content/grabwp-tenancy-pro/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:240
+#: includes/class-grabwp-tenancy-status-checker.php:263
 msgid "SQLite directory inside uploads/"
 msgstr "Thư mục SQLite nằm trong uploads/"
 
-#: includes/class-grabwp-tenancy-status-checker.php:241
+#: includes/class-grabwp-tenancy-status-checker.php:264
 msgid "SQLite databases are inside wp-content/uploads/. Recommended: wp-content/grabwp-tenancy-sqlite/."
 msgstr "Cơ sở dữ liệu SQLite nằm trong wp-content/uploads/. Khuyên dùng: wp-content/grabwp-tenancy-sqlite/."
 
-#: includes/class-grabwp-tenancy-status-checker.php:260
+#: includes/class-grabwp-tenancy-status-checker.php:283
 msgid "Directory paths hardcoded in wp-config.php"
 msgstr "Các đường dẫn thư mục được hardcode trong wp-config.php"
 
-#: includes/class-grabwp-tenancy-status-checker.php:261
+#: includes/class-grabwp-tenancy-status-checker.php:284
 msgid "Constants defined before load.php override all auto-detection and Pro admin directory settings."
 msgstr "Các hằng số được định nghĩa trước file load.php sẽ ghi đè tất cả cài đặt tự động phát hiện và cài đặt thư mục quản trị Pro."
 
-#: includes/class-grabwp-tenancy-status-checker.php:276
+#: includes/class-grabwp-tenancy-status-checker.php:299
 msgid "Multiple tenant-aliases.php files detected"
 msgstr "Phát hiện nhiều file tenant-aliases.php"
 
-#: includes/class-grabwp-tenancy-status-checker.php:277
+#: includes/class-grabwp-tenancy-status-checker.php:300
 msgid "Only the copy at the active base directory is loaded. Remove stale copies to prevent confusion."
 msgstr "Chỉ bản sao ở thư mục cơ sở đang hoạt động mới được tải. Hãy xóa các bản sao cũ để tránh gây nhầm lẫn."
 
-#: includes/class-grabwp-tenancy-status-checker.php:293
+#: includes/class-grabwp-tenancy-status-checker.php:316
 msgid "Unknown"
 msgstr "Không xác định"
 
@@ -3217,3 +3217,16 @@ msgstr "Không thể tạo thẻ."
 #: includes/class-grabwp-tenancy-tenant-tags-admin.php:251
 msgid "Security check failed. Reload the page and try again."
 msgstr "Kiểm tra bảo mật thất bại. Hãy tải lại trang và thử lại."
+
+#: admin/views/partials/system-check.php:77
+msgid "Shared SEO files"
+msgstr "Tệp SEO dùng chung"
+
+#: admin/views/partials/system-check.php:80
+#, php-format
+msgid "These files in the site root are served to every site (main and all tenants): %s. Remove them or move the content into each site's SEO plugin settings."
+msgstr "Các tệp này trong thư mục gốc của trang web được phục vụ cho mọi trang web (trang chính và tất cả tenant): %s. Hãy xóa chúng hoặc chuyển nội dung vào cài đặt plugin SEO của từng trang web."
+
+#: admin/views/partials/system-check.php:82
+msgid "No shared crawl files found in the site root."
+msgstr "Không tìm thấy tệp crawl dùng chung nào trong thư mục gốc của trang web."

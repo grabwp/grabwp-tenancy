@@ -72,6 +72,17 @@ if ( $grabwp_check_main ) {
 	</div>
 
 	<?php include __DIR__ . '/setup-file-safety-card.php'; ?>
+	<?php if ( $grabwp_check_main ) : ?>
+		<div class="grabwp-env-card">
+			<div class="grabwp-env-card-header"><strong><?php esc_html_e( 'Shared SEO files', 'grabwp-tenancy' ); ?></strong></div>
+			<?php $grabwp_crawl_files = GrabWP_Tenancy_Status_Checker::get_shared_crawl_files(); ?>
+			<?php if ( $grabwp_crawl_files ) : ?>
+				<p class="grabwp-env-note"><?php echo esc_html( sprintf( __( 'These files in the site root are served to every site (main and all tenants): %s. Remove them or move the content into each site\'s SEO plugin settings.', 'grabwp-tenancy' ), implode( ', ', $grabwp_crawl_files ) ) ); ?></p>
+			<?php else : ?>
+				<p class="grabwp-env-note"><?php esc_html_e( 'No shared crawl files found in the site root.', 'grabwp-tenancy' ); ?></p>
+			<?php endif; ?>
+		</div>
+	<?php endif; ?>
 </div>
 
 <details class="grabwp-status-sysinfo">

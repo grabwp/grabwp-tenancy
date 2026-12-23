@@ -15,6 +15,29 @@ if ( ! defined( 'ABSPATH' ) ) {
 class GrabWP_Tenancy_Status_Checker {
 
 	/**
+	 * Known crawl files which may shadow WordPress in a shared document root.
+	 * This does not identify ownership or prove that routing is safe.
+	 *
+	 * @return string[] Existing names only.
+	 */
+	public static function get_shared_crawl_files() {
+		$found = array();
+		$roots = array( ABSPATH );
+		if ( ! empty( $_SERVER['DOCUMENT_ROOT'] ) && is_string( $_SERVER['DOCUMENT_ROOT'] ) ) {
+			$roots[] = $_SERVER['DOCUMENT_ROOT']; // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+		}
+		foreach ( array( 'robots.txt', 'sitemap.xml', 'sitemap_index.xml', 'wp-sitemap.xml', 'llms.txt' ) as $name ) {
+			foreach ( $roots as $root ) {
+				if ( file_exists( rtrim( $root, '/\\' ) . '/' . $name ) ) {
+					$found[] = $name;
+					break;
+				}
+			}
+		}
+		return $found;
+	}
+
+	/**
 	 * Get wp-config.php loader status.
 	 *
 	 * @return array

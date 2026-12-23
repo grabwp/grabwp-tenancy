@@ -4,7 +4,7 @@ Tags: multi-tenant, multisite, multi site, multi domain, saas
 Requires at least: 5.0
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.1.19
+Stable tag: 1.1.20
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Plugin URI: https://grabwp.com
@@ -104,6 +104,11 @@ Yes. GrabWP Tenancy is built for WordPress freelancers and agencies managing mul
 **📖 Need detailed setup instructions?** Visit our [complete documentation](https://grabwp.com) for step-by-step guides and troubleshooting.
 
 == Changelog ==
+
+= 1.1.20 =
+* New: Shared SEO files card on the Status page. It lists robots.txt, sitemap and llms.txt files in the site root, because those files are served to the main site and every tenant.
+* Fix: With ThinkRank SEO, robots.txt, sitemaps and llms.txt are now generated for each site instead of being written as shared files in the site root, so one site's crawl files no longer show up on another site.
+* Fix: With Yoast SEO, each tenant now keeps and serves its own llms.txt instead of sharing one file in the site root.
 
 = 1.1.19 =
 * Enhance: Copy diagnostics on the Status page now includes your GrabWP Settings values and shows which ones are preset in wp-config.php. Secrets stay redacted.

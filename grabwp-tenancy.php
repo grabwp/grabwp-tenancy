@@ -3,7 +3,7 @@
  * Plugin Name: GrabWP Tenancy
  * Plugin URI: https://grabwp.com/tenancy
  * Description: Foundation multi-tenant WordPress solution with shared MySQL database and separated uploads. Designed to be extended by GrabWP Tenancy Pro for advanced features.
- * Version: 1.1.19
+ * Version: 1.1.20
  * Author: GrabWP
  * Author URI: https://grabwp.com
  * License: GPLv2 or later
@@ -29,7 +29,7 @@ if ( ! defined( 'GRABWP_MAINSITE_ID' ) ) {
 }
 
 // Define plugin constants
-define( 'GRABWP_TENANCY_VERSION', '1.1.19' );
+define( 'GRABWP_TENANCY_VERSION', '1.1.20' );
 define( 'GRABWP_TENANCY_PLUGIN_FILE', __FILE__ );
 define( 'GRABWP_TENANCY_PLUGIN_DIR', plugin_dir_path( __FILE__ ) );
 // Use content_url() to avoid symlink path resolution issues on some hosts
@@ -132,11 +132,29 @@ final class GrabWP_Tenancy {
 	 */
 	private function init_hooks() {
 		add_action( 'plugins_loaded', array( $this, 'on_plugins_loaded' ) );
+		add_action( 'plugins_loaded', array( $this, 'init_thinkrank' ), 20 );
+		add_action( 'activated_plugin', array( $this, 'activate_thinkrank' ) );
 		add_action( 'init', array( $this, 'init' ) );
 
 		// Activation and deactivation hooks
 		require_once GRABWP_TENANCY_PLUGIN_DIR . 'includes/class-grabwp-tenancy-installer.php';
 		// Removed activation/deactivation hook registration from here
+	}
+
+	/** Initialize ThinkRank compatibility on every site where it is active. */
+	public function init_thinkrank() {
+		if ( defined( 'THINKRANK_VERSION' ) ) {
+			require_once $this->plugin_dir . 'includes/class-grabwp-tenancy-thinkrank.php';
+			GrabWP_Tenancy_ThinkRank::register();
+		}
+	}
+
+	/** Handle ThinkRank's first activation, when it was not active at plugins_loaded. */
+	public function activate_thinkrank( $plugin ) {
+		if ( defined( 'THINKRANK_PLUGIN_BASENAME' ) && THINKRANK_PLUGIN_BASENAME === $plugin ) {
+			$this->init_thinkrank();
+			GrabWP_Tenancy_ThinkRank::force_dynamic();
+		}
 	}
 
 	/**

@@ -43,6 +43,9 @@ class GrabWP_Tenancy_Loader {
 	private function init_hooks() {
 		// Admin access token handling - early priority for tenant sites
 		if ( $this->plugin->is_tenant() ) {
+			require_once __DIR__ . '/class-grabwp-tenancy-yoast-llms.php';
+			add_filter( 'wpseo_llmstxt_filesystem_path', array( 'GrabWP_Tenancy_Yoast_Llms', 'path' ), PHP_INT_MAX );
+			add_action( 'template_redirect', array( 'GrabWP_Tenancy_Yoast_Llms', 'serve' ), 0 );
 			add_action( 'init', array( $this, 'handle_admin_token' ), 5 );
 			add_filter( 'login_message', array( $this, 'display_login_error_message' ) );
 
